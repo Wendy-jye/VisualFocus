@@ -1,0 +1,15 @@
+__pycache__/
+outputs/
+*.pth
+
+samples/
+.vf-local.json
+start.local.cmd
+.env
+.env.*
+.venv/
+models/
+data/
+*.pt
+*.npy
+*.zip

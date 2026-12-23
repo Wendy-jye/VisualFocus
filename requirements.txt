@@ -1,0 +1,7 @@
+torch
+numpy
+Pillow
+opencv-python
+scipy
+streamlit>=1.45
+scikit-image
